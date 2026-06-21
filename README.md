@@ -1,2 +1,2 @@
-# miniproject-1
-this is my new project
+# Minipro1
+this is my first project
